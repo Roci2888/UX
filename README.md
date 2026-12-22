@@ -95,11 +95,11 @@ The purpose is to identify approaches that could be useful in our context and re
 
 This comparison provides a reference for our design decisions. Any features we choose to adapt will still need to be evaluated with students and traditional educators to understand whether they respond to their needs.
 
-![Benchmark1](./Files/Benchmark1.jpg)
-![Benchmark2](./Files/Benchmark2.jpg)
-![Benchmark3](./Files/Benchmark3.jpg)
-![Benchmark4](./Files/Benchmark4.jpg)
-![Benchmark5](./Files/Benchmark5.jpg)
+![Benchmark1](./Files/Person_UX_&_Value_Proposition/Benchmark1.jpg)
+![Benchmark2](./Files/Person_UX_&_Value_Proposition/Benchmark2.jpg)
+![Benchmark3](./Files/Person_UX_&_Value_Proposition/Benchmark3.jpg)
+![Benchmark4](./Files/Person_UX_&_Value_Proposition/Benchmark4.jpg)
+![Benchmark5](./Files/Person_UX_&_Value_Proposition/Benchmark5.jpg)
 
 ---
 
@@ -109,7 +109,7 @@ We created a Customer Journey Map to explore how a 5th-grade student might exper
 The map helped us consider more than the activities offered by the app. Students may feel embarrassed when practicing unfamiliar sounds, struggle with the initial setup, or lose interest if the lessons become repetitive. Our proposed responses include guided access, replayable recordings from traditional educators, and short activities connected to everyday situations and local culture. Throughout the journey, the traditional educator remains an important source of guidance and encouragement.
 
 This map represents our proposed experience rather than findings from user testing. We will need to validate these assumptions with students and traditional educators to understand whether the application supports their learning needs and respects the way Mapudungun is spoken in their communities.
-![Customer_Journey_Map_Part1](./Files/Customer_Journey_Map.png)
+![Customer_Journey_Map_Part1](./Files/Person_UX_&_Value_Proposition/Customer_Journey_Map.png)
 
 ---
 ## 7. Navigation
