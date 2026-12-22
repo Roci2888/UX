@@ -10,17 +10,20 @@ User experience study for an intercultural Mapudungun learning application
 - [4. Solutions Scope](#4-solutions-scope)
 - [5. Benchmark](#5-Benchmark)
 - [6. Customer Journey Map](#6-customer-journey-map)
-<!--
 - [7. Navigation](#7-Navigation)
   - [7.1. Initial Aporach](#71-first-aproach)
+<!--
   - [7.2. Improved Navigation](#72-improved-navigation)
 -->
-- [7. Wireframes](#7-wireframes)
-<!--
+- [8. Wireframes](#8-wireframes)
 - [9. Mockups](#9-mockups)
   - [9.1. Initial Aproach](#91-initial-aproach)
+<!--
   - [9.2. Improved Mockups](#92-improved-mockups)
 -->
+---
+
+Figma: https://www.figma.com/design/Er96IGL7JXs9sz1W9xI9P2/WireFrame?node-id=184-612&p=f&t=YmBvnpLTa0k6AUBk-0
 
 ---
 
@@ -60,7 +63,7 @@ want to get out of it but what the users want to get out of the application.
 From this approach, a Value Proposition Canvas is used to determine what the
 people want to earn from our solution and how we are going to respond to those needs.
 
-![Value Proposition Canvas](./Files/Value_Proposition_Canvas.png)
+![Value Proposition Canvas](./Files/Person_UX_&_Value_Proposition/Value_Proposition_Canvas.png)
 
 ---
 
@@ -78,9 +81,9 @@ in their communities. In short, it is a dynamic, community-driven educational to
 that prevents the language from being reduced to a mere game while maintaining an
 experience engaging enough for young digital natives.
 
-![Person_UX_1](./Files/Person_UX_1.png)
-![Person_UX_2](./Files/Person_UX_2.png)
-![Person_UX_3](./Files/Person_UX_3.png)
+![Person_UX_1](./Files/Person_UX_&_Value_Proposition/Person_UX_1.png)
+![Person_UX_2](./Files/Person_UX_&_Value_Proposition/Person_UX_2.png)
+![Person_UX_3](./Files/Person_UX_&_Value_Proposition/Person_UX_3.png)
 
 ---
 
@@ -109,18 +112,19 @@ This map represents our proposed experience rather than findings from user testi
 ![Customer_Journey_Map_Part1](./Files/Customer_Journey_Map.png)
 
 ---
-<!--
 ## 7. Navigation
 
 ### 7.1. First Aproach
 
+---
+<!--
 ### 7.2. Improved Navigation
 
 ---
 
 -->
 
-## 7. Wireframes
+## 8. Wireframes
 
 The wireframes present the proposed structure of our Mapudungun learning application. At this stage, we focus on how content is organized, where the main actions are placed, and how students and educators move between screens. These designs provide a starting point for reviewing the application before refining its visual appearance.
 
@@ -128,35 +132,36 @@ We organized the screens around public information, student activities, and teac
 
 These wireframes build on the needs considered in our Customer Journey Map, particularly clear access to learning activities and support from the traditional educator. They also help us review whether the proposed features support our goal of teaching Mapudungun through local voices and meaningful cultural contexts. The layouts and navigation still need to be evaluated with students and educators.
 
-![Material_didactico-La_familia](./Files/Material_didactico-La_familia.png)
-![Inicio](./Files/Inicio.png)
-![Mision_y_vision](./Files/Mision_y_vision.png)
-![Relatos_(epew)](./Files/Relatos_(epew).png)
+![Material_didactico-La_familia](./Files/wireframe/Material_didactico-La_familia.png)
+![Inicio](./Files/wireframe/Inicio.png)
+![Mision_y_vision](./Files/wireframe/Mision_y_vision.png)
+![Relatos_(epew)](./Files/wireframe/Relatos_(epew).png)
 
-![Panel_del_estudiante](./Files/Panel_del_estudiante.png)
-![Iniciar_sesion](./Files/Iniciar_sesion.png)
-![Registrarse](./Files/Registrarse.png)
-![Material_didactico](./Files/Material_didactico.png)
+![Panel_del_estudiante](./Files/wireframe/Panel_del_estudiante.png)
+![Iniciar_sesion](./Files/wireframe/Iniciar_sesion.png)
+![Registrarse](./Files/wireframe/Registrarse.png)
+![Material_didactico](./Files/wireframe/Material_didactico.png)
 
-![Profesor-Resumen](./Files/Profesor-Resumen.png)
-![Profesor-Ficha_del_estudiante](./Files/Profesor-Ficha_del_estudiante.png)
-![Profesor-Crear_actividad](./Files/Profesor-Crear_actividad.png)
-![Profesor-Progreso_e_informes](./Files/Profesor-Progreso_e_informes.png)
+![Profesor-Resumen](./Files/wireframe/Profesor-Resumen.png)
+![Profesor-Ficha_del_estudiante](./Files/wireframe/Profesor-Ficha_del_estudiante.png)
+![Profesor-Crear_actividad](./Files/wireframe/Profesor-Crear_actividad.png)
+![Profesor-Progreso_e_informes](./Files/wireframe/Profesor-Progreso_e_informes.png)
 
-![Profesor-Clases_y_estudiantes](./Files/Profesor-Clases_y_estudiantes.png)
-![Profesor-Tareas_y_evaluacion](./Files/Profesor-Tareas_y_evaluacion.png)
-![Profesor-Biblioteca_docente](./Files/Profesor-Biblioteca_docente.png)
-![Profesor-Mensajes](./Files/Profesor-Mensajes.png)
+![Profesor-Clases_y_estudiantes](./Files/wireFrame/Profesor-Clases_y_estudiantes.png)
+![Profesor-Tareas_y_evaluacion](./Files/wireframe/Profesor-Tareas_y_evaluacion.png)
+![Profesor-Biblioteca_docente](./Files/wireframe/Profesor-Biblioteca_docente.png)
+![Profesor-Mensajes](./Files/wireframe/Profesor-Mensajes.png)
 
-![Relato-Nahuel_aprende_a_escuchar](./Files/Relato-Nahuel_aprende_a_escuchar.png)
+![Relato-Nahuel_aprende_a_escuchar](./Files/wireframe/Relato-Nahuel_aprende_a_escuchar.png)
 
 ---
 
-<!--
 ## 9. Mockups
 
 ### 9.1. Initial Aproach
 
+---
+<!--
 ### 9.2. Improved Mockups
 
 ---
