@@ -128,6 +128,8 @@ This map represents our proposed experience rather than findings from user testi
 
 ### 7.1. First Aproach
 
+![Flujo_Inicial](./Files/Flujo_Inicial.svg)
+
 ---
 <!--
 ### 7.2. Improved Navigation
