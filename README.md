@@ -19,15 +19,15 @@ User experience study for an intercultural Mapudungun learning application
 - [2. Team](#2-Team)
 - [3. Strategy](#3-strategy)
 - [4. Solutions Scope](#4-solutions-scope)
-- [6. Low-Fi](#5-Low-Fi)
-- [6. Benchmark](#6-Benchmark)
-- [7. Customer Journey Map](#6-customer-journey-map)
-- [8. Navigation](#8-Navigation)
-  - [8.1. Initial Aporach](#81-first-aproach)
+- [5. Benchmark](#5-Benchmark)
+- [6. Customer Journey Map](#6-customer-journey-map)
+- [7. Navigation](#7-Navigation)
+  - [7.1. Initial Aporach](#71-first-aproach)
 <!--
-  - [8.2. Improved Navigation](#82-improved-navigation)
+  - [7.2. Improved Navigation](#72-improved-navigation)
 -->
-- [9. Wireframes](#8-wireframes)
+- [8. Low-Fi](#8-Low-Fi)
+- [9. Wireframes](#9-wireframes)
 - [10. Mockups](#10-mockups)
   - [10.1. Initial Aproach](#101-initial-aproach)
 <!--
@@ -99,22 +99,7 @@ experience engaging enough for young digital natives.
 
 ---
 
-## 5. Low-Fi
-![Contacto](./Files/Low-Fi/Contacto.png)
-![Inicio_Estudiante](./Files/Low-Fi/Inicio_Estudiante.png)
-![Inicio_Profesor](./Files/Low-Fi/Inicio_Profesor.png)
-![Inico_Estudiante_v1](./Files/Low-Fi/Inico_Estudiante_v1.png)
-![Mision_De_Escuela](./Files/Low-Fi/Mision_De_Escuela.png)
-![Profesor_Crea_Juego](./Files/Low-Fi/Profesor_Crea_Juego.png)
-![Recopilar_Nivel_De_Mapudungun](./Files/Low-Fi/Recopilar_Nivel_De_Mapudungun.png)
-![Selecion_Estudiante](./Files/Low-Fi/Selecion_Estudiante.png)
-![Video_Palabras_Clave](./Files/Low-Fi/Video_Palabras_Clave.png)
-![Video_Palabras_Clave_v1](./Files/Low-Fi/Video_Palabras_Clave_v1.png)
-![Contacto](./Files/Low-Fi/Contacto.png)
-
----
-
-## 6. Benchmark
+## 5. Benchmark
 
 We use benchmarking to compare existing solutions and explore ideas for our Mapudungun learning application. Our comparison focuses on aspects relevant to the project, such as navigation, the organization of learning materials, audio resources, student engagement, and support for educators.
 
@@ -130,7 +115,7 @@ This comparison provides a reference for our design decisions. Any features we c
 
 ---
 
-## 7. Customer Journey Map
+## 6. Customer Journey Map
 We created a Customer Journey Map to explore how a 5th-grade student might experience our Mapudungun learning application, from discovering it in class to using it regularly. We divided this journey into five stages: awareness, consideration, access and setup, familiarization with the app, and regular use. For each stage, we considered the student's actions, touchpoints, emotions, possible difficulties, and proposed solutions.
 
 The map helped us consider more than the activities offered by the app. Students may feel embarrassed when practicing unfamiliar sounds, struggle with the initial setup, or lose interest if the lessons become repetitive. Our proposed responses include guided access, replayable recordings from traditional educators, and short activities connected to everyday situations and local culture. Throughout the journey, the traditional educator remains an important source of guidance and encouragement.
@@ -139,17 +124,32 @@ This map represents our proposed experience rather than findings from user testi
 ![Customer_Journey_Map_Part1](./Files/Benchmark_&_Customer_Journey_Map/Customer_Journey_Map.png)
 
 ---
-## 8. Navigation
+## 7. Navigation
 
-### 8.1. First Aproach
+### 7.1. First Aproach
 
 ---
 <!--
-### 8.2. Improved Navigation
+### 7.2. Improved Navigation
 
 ---
 
 -->
+
+## 5. Low-Fi
+![Contacto](./Files/Low-Fi/Contacto.png)
+![Inicio_Estudiante](./Files/Low-Fi/Inicio_Estudiante.png)
+![Inicio_Profesor](./Files/Low-Fi/Inicio_Profesor.png)
+![Inico_Estudiante_v1](./Files/Low-Fi/Inico_Estudiante_v1.png)
+![Mision_De_Escuela](./Files/Low-Fi/Mision_De_Escuela.png)
+![Profesor_Crea_Juego](./Files/Low-Fi/Profesor_Crea_Juego.png)
+![Recopilar_Nivel_De_Mapudungun](./Files/Low-Fi/Recopilar_Nivel_De_Mapudungun.png)
+![Selecion_Estudiante](./Files/Low-Fi/Selecion_Estudiante.png)
+![Video_Palabras_Clave](./Files/Low-Fi/Video_Palabras_Clave.png)
+![Video_Palabras_Clave_v1](./Files/Low-Fi/Video_Palabras_Clave_v1.png)
+![Contacto](./Files/Low-Fi/Contacto.png)
+
+---
 
 ## 9. Wireframes
 
