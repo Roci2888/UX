@@ -136,7 +136,7 @@ This map represents our proposed experience rather than findings from user testi
 
 -->
 
-## 5. Low-Fi
+## 8. Low-Fi
 ![Contacto](./Files/Low-Fi/Contacto.png)
 ![Inicio_Estudiante](./Files/Low-Fi/Inicio_Estudiante.png)
 ![Inicio_Profesor](./Files/Low-Fi/Inicio_Profesor.png)
