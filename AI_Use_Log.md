@@ -1,5 +1,5 @@
 ## AI Use Log
-Se utilizo IA para la mayoría de imágenes, se tranformaron fotos a dibujo. También se utilizó para crear la estructura de botones e iconos del figma, después se acomodaron botones títulos etc., pero el contenido fue todo creado por nosotros.
+AI was used for most of the images, turning photos into drawings. It was also used to create the structure of the buttons and icons in Figma. We then arranged the buttons, titles, etc., but all the content was created by us.
 
 | Tool | Used for | AI contribution | Team work |
 |---|---|---|---|
