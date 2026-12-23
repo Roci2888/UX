@@ -9,7 +9,7 @@ La imporporación de una IA (evaluar el lugar a agregar)
 
 creo que eso nomas >w< ^w^
 
-# Mapudungun Learning UX Project (WIP)
+# Mapudungun Learning UX Project
 
 User experience study for an intercultural Mapudungun learning application
 
