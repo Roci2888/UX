@@ -123,10 +123,9 @@ This map represents our proposed experience rather than findings from user testi
 ![Customer_Journey_Map_Part1](./Files/Benchmark_&_Customer_Journey_Map/Customer_Journey_Map.png)
 
 ---
-## 7. Navigation
+## 7. Low-fi
 
-### 7.1. First Aproach
-
+link Low-fi: https://www.figma.com/design/Er96IGL7JXs9sz1W9xI9P2/WireFrame?node-id=184-612&p=f&t=trRqNvjDT4rI6yCE-0
 ---
 <!--
 ### 7.2. Improved Navigation
