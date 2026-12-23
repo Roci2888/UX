@@ -1,4 +1,4 @@
-# Mapudungun Learning UX Project (WIP)
+# Mapudungun Learning UX Project 
 
 User experience study for an intercultural Mapudungun learning application
 
